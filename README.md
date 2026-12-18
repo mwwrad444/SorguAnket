@@ -4,12 +4,12 @@ C# Windows Forms ilə yazılmış sadə anket proqramı ("Müasir proqramlaşdı
 
 ## İmkanlar
 
-- Yeni anket yaratmaq (suallar və cavab variantları)
-- Anketi doldurmaq (ad, yaş, cins və hər suala bir cavab)
-- Nəticələrə baxmaq (hər variantın səs sayı və faizi)
-- Anketi silmək
+- Anketi doldurmaq: ad, yaş, cins və sosial şəbəkələr haqqında 4 sual
+- Cavabların cədvəldə (DataGridView) göstərilməsi
+- Ada görə axtarış və seçilmiş cavabın silinməsi
+- Nəticələr: hər variantı neçə nəfərin seçdiyi və faizi
 
-Anketlər proqramın yanındakı `anketler.json` faylında saxlanılır.
+Cavablar yalnız proqram açıq olduqda saxlanılır.
 
 ## İşə salmaq
 
