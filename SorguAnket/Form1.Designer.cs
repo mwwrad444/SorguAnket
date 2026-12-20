@@ -316,7 +316,11 @@ namespace SorguAnket
             button1.Size = new Size(380, 34);
             button1.TabIndex = 10;
             button1.Text = "Cavabı əlavə et";
-            button1.UseVisualStyleBackColor = true;
+            button1.BackColor = Color.SeaGreen;
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
+            button1.ForeColor = Color.White;
+            button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             //
             // label4
@@ -332,6 +336,7 @@ namespace SorguAnket
             //
             dataGridView1.AllowUserToAddRows = false;
             dataGridView1.AllowUserToDeleteRows = false;
+            dataGridView1.BackgroundColor = Color.White;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Column1, Column2, Column3, Column4, Column5, Column6, Column7 });
             dataGridView1.Location = new Point(405, 35);
@@ -405,7 +410,9 @@ namespace SorguAnket
             button5.Size = new Size(130, 27);
             button5.TabIndex = 14;
             button5.Text = "Ada görə axtar";
-            button5.UseVisualStyleBackColor = true;
+            button5.BackColor = Color.LightSteelBlue;
+            button5.FlatStyle = FlatStyle.Flat;
+            button5.UseVisualStyleBackColor = false;
             button5.Click += button5_Click;
             //
             // button2
@@ -415,7 +422,10 @@ namespace SorguAnket
             button2.Size = new Size(170, 27);
             button2.TabIndex = 15;
             button2.Text = "Seçilmiş cavabı sil";
-            button2.UseVisualStyleBackColor = true;
+            button2.BackColor = Color.IndianRed;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.ForeColor = Color.White;
+            button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             //
             // button3
@@ -425,7 +435,11 @@ namespace SorguAnket
             button3.Size = new Size(683, 34);
             button3.TabIndex = 16;
             button3.Text = "Nəticələri göstər";
-            button3.UseVisualStyleBackColor = true;
+            button3.BackColor = Color.SteelBlue;
+            button3.FlatStyle = FlatStyle.Flat;
+            button3.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold);
+            button3.ForeColor = Color.White;
+            button3.UseVisualStyleBackColor = false;
             button3.Click += button3_Click;
             //
             // listBox1
@@ -440,6 +454,7 @@ namespace SorguAnket
             // label5
             //
             label5.AutoSize = true;
+            label5.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             label5.Location = new Point(405, 606);
             label5.Name = "label5";
             label5.Size = new Size(130, 15);
@@ -453,13 +468,17 @@ namespace SorguAnket
             button4.Size = new Size(150, 34);
             button4.TabIndex = 19;
             button4.Text = "Çıxış";
-            button4.UseVisualStyleBackColor = true;
+            button4.BackColor = Color.SlateGray;
+            button4.FlatStyle = FlatStyle.Flat;
+            button4.ForeColor = Color.White;
+            button4.UseVisualStyleBackColor = false;
             button4.Click += button4_Click;
             //
             // Form1
             //
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.AliceBlue;
             ClientSize = new Size(1100, 642);
             Controls.Add(button4);
             Controls.Add(label5);
